@@ -24,7 +24,7 @@ stacks:
             - name: full log on 400
               expr: response.status >= 400 && response.status < 500
               mode: full
-
+      - type: report_usage
 tap:
   direction: egress # (all|egress|egress-external|egress-internal|ingress)
   ignore_loopback: true
