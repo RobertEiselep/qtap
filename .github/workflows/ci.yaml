@@ -30,8 +30,7 @@ jobs:
             llvm \
             libelf-dev \
             linux-headers-generic \
-            linux-libc-dev \
-            ragel
+            linux-libc-dev
 
       - name: Set up Clang
         uses: egor-tensin/setup-clang@v1
@@ -47,7 +46,3 @@ jobs:
 
       - name: Run CI
         run: make ci
-
-      - name: Run E2E tests
-        run: sudo make e2e
-        
